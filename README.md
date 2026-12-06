@@ -46,7 +46,7 @@ Some are better for research or internal platforms than daily pair programming.
 | [Goose](https://github.com/aaif-goose/goose) | Desktop, CLI, API | Local workflow automation across code, tools, APIs, MCP extensions, and many models |
 | [OpenHands](https://www.openhands.dev/) | Self-hosted/cloud platform | Cloud coding agents, Docker or Kubernetes isolation, team governance, and auditability |
 | [mini-SWE-agent](https://mini-swe-agent.com/) | CLI, Python framework | Minimal, hackable issue-solving agent for research, benchmarks, and command-line tasks |
-| [Mercury CLI](https://github.com/Whq02/MercuryCLI) | Terminal | Parallel sessions and cross-provider crewmates in your own git repos, on 22 providers or a local or rented GPU model |
+| [Mercury CLI](https://github.com/Whq02/MercuryCLI) | Terminal | Parallel sessions and cross-provider crewmates in your own git repos, on 80+ providers or a local or rented GPU model |
 
 ## Terminal-First Agents
 
@@ -122,7 +122,7 @@ models in an agentic shell.
 [Mercury CLI](https://github.com/Whq02/MercuryCLI) is an open-source
 (Apache-2.0) terminal coding agent written in TypeScript for macOS, Linux and
 Windows. It runs several sessions side by side on one screen, launches
-crewmates in isolated git worktrees with file leases, and connects 22 model
+crewmates in isolated git worktrees with file leases, and connects 80+ model
 providers through your own API keys or subscriptions, or your own weights on
 your machine (`/localsetup`) or a rented GPU (`/llmhost`). Project memory,
 LSP, a DAP debugger, a browser and computer use are built in. Install from npm
