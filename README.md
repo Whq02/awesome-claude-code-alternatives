@@ -131,9 +131,8 @@ LSP, a DAP debugger, a browser and computer use are built in. Install from npm
 
 Choose Mercury CLI when you want to mix providers and local models in one
 terminal and keep several agents working at once without leaving your shell.
-It is a beta (1.0.0-beta.44 at the time of writing) from a single developer, so
-expect frequent releases; using a provider subscription through it is subject
-to that provider's terms.
+It is a young project with frequent releases (1.1.4 at the time of writing).
+Using a provider subscription through it is subject to that provider's terms.
 
 ## Editor And Multi-Surface Agents
 
